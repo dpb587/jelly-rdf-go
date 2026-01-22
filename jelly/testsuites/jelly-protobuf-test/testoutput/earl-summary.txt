@@ -1,0 +1,678 @@
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_001>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: options: max_name_table_size: invalid value (system max: 4096): 10000000\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_002>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: options: max_prefix_table_size: invalid value (system max: 1024): 10000000\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_003>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: options: max_datatype_table_size: invalid value (system max: 256): 10000000\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_005>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: prefix_entry: prefix lookup table not enabled\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_006>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: prefix_entry: prefix entry id 5 out of range (1-4)\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_007>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: triple: predicate: iri: prefix_id 5 out of range\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_008>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: name_entry: name entry id 17 out of range (1-16)\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_010>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: invalid row (PHYSICAL_STREAM_TYPE_TRIPLES): quad\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_012>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: triple: subject: invalid value: repeated without previous\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/neg_013>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: triple: object: literal: invalid datatype_id: 0\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_001>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_002>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_003>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_004>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_005>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_006>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_007>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_008>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_009>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_011>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_012>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_013>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_014>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_015>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_016>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_017>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1/pos_018>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/neg_001>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: invalid row (PHYSICAL_STREAM_TYPE_QUADS): triple\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/neg_002>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: invalid row (PHYSICAL_STREAM_TYPE_QUADS): graph_start\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_001>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_002>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_003>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_004>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_005>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_006>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_007>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_008>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_009>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_010>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_1_1/pos_011>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/neg_001>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: invalid row (PHYSICAL_STREAM_TYPE_QUADS): triple\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/neg_002>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: invalid row (PHYSICAL_STREAM_TYPE_QUADS): graph_start\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/neg_003>
+  earl:outcome earl:passed
+  <http://purl.org/dc/terms/description> "error (expected): decode jelly: invalid row (PHYSICAL_STREAM_TYPE_QUADS): graph_end\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/pos_001>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/pos_002>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/pos_003>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/pos_004>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/pos_005>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/pos_006>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/pos_007>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1/pos_008>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1_generalized/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1_generalized/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1_generalized/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1_generalized/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_1_1_generalized/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1_generalized/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1_generalized/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1_generalized/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1_generalized/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_1_1_generalized/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/neg_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/neg_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/neg_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/pos_007>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star/pos_008>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/neg_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/neg_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/neg_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star/pos_007>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/neg_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/neg_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/neg_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/graphs_rdf_star/pos_007>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/neg_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/neg_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/neg_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/quads_rdf_star_generalized/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/neg_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/neg_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/neg_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/from_jelly/triples_rdf_star_generalized/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/neg_001>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/neg_002>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_001>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_002>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_003>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_004>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_005>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_006>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_007>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_008>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_009>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_010>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_011>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_012>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_013>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_014>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_015>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1/pos_016>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1/pos_001>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1/pos_002>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1/pos_003>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1/pos_004>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1/pos_005>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1/pos_006>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_001>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_002>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_003>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_004>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_005>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_006>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_007>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_008>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_1_1/pos_009>
+  earl:outcome earl:passed
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1_generalized/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1_generalized/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1_generalized/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1_generalized/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_1_1_generalized/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1_generalized/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1_generalized/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1_generalized/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1_generalized/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_1_1_generalized/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "Generalized RDF not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star/pos_007>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star/pos_008>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star/pos_007>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_star/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_star/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_star/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_star/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_star/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_star/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/graphs_rdf_star/pos_007>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star_generalized/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star_generalized/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star_generalized/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star_generalized/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star_generalized/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/quads_rdf_star_generalized/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star_generalized/pos_001>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star_generalized/pos_002>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star_generalized/pos_003>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star_generalized/pos_004>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star_generalized/pos_005>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
+
+<https://w3id.org/jelly/dev/tests/rdf/to_jelly/triples_rdf_star_generalized/pos_006>
+  earl:outcome earl:inapplicable
+  <http://purl.org/dc/terms/description> "RDF-star not supported\n\n"
