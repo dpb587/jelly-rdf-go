@@ -11,7 +11,6 @@ import (
 type DecoderConfig struct {
 	bnStringFactory      blanknodes.StringFactory
 	initialStreamOptions *jellypb.RdfStreamOptions
-	initialLookupTables  *LookupTables
 	maxNameTableSize     *uint32
 	maxPrefixTableSize   *uint32
 	maxDatatypeTableSize *uint32
@@ -25,12 +24,6 @@ func (b DecoderConfig) SetBlankNodeStringFactory(v blanknodes.StringFactory) Dec
 
 func (b DecoderConfig) SetInitialStreamOptions(v *jellypb.RdfStreamOptions) DecoderConfig {
 	b.initialStreamOptions = v
-
-	return b
-}
-
-func (b DecoderConfig) SetInitialLookupTables(v LookupTables) DecoderConfig {
-	b.initialLookupTables = &v
 
 	return b
 }
@@ -60,10 +53,6 @@ func (b DecoderConfig) apply(s *DecoderConfig) {
 
 	if b.initialStreamOptions != nil {
 		s.initialStreamOptions = b.initialStreamOptions
-	}
-
-	if b.initialLookupTables != nil {
-		s.initialLookupTables = b.initialLookupTables
 	}
 
 	if b.maxNameTableSize != nil {
@@ -114,36 +103,6 @@ func (b DecoderConfig) newDecoder(streamDecoder jellypbio.RdfStreamReader) (*Dec
 		err := d.processOptions(b.initialStreamOptions)
 		if err != nil {
 			return nil, fmt.Errorf("apply stream options: %w", err)
-		}
-	}
-
-	if b.initialLookupTables != nil {
-		for _, entry := range b.initialLookupTables.Names {
-			if entry.ID < 1 || int(entry.ID) >= len(d.nameLookup) {
-				return nil, fmt.Errorf("initial lookup tables: name id out of bounds: %d", entry.ID)
-			}
-
-			d.nameLookup[entry.ID-1] = entry.String
-		}
-
-		if d.prefixLookup != nil {
-			for _, entry := range b.initialLookupTables.Prefixes {
-				if entry.ID < 1 || int(entry.ID) >= len(d.prefixLookup) {
-					return nil, fmt.Errorf("initial lookup tables: prefix id out of bounds: %d", entry.ID)
-				}
-
-				d.prefixLookup[entry.ID-1] = entry.String
-			}
-		}
-
-		if d.datatypeLookup != nil {
-			for _, entry := range b.initialLookupTables.Datatypes {
-				if entry.ID < 1 || int(entry.ID) >= len(d.datatypeLookup) {
-					return nil, fmt.Errorf("initial lookup tables: datatype id out of bounds: %d", entry.ID)
-				}
-
-				d.datatypeLookup[entry.ID-1] = entry.String
-			}
 		}
 	}
 

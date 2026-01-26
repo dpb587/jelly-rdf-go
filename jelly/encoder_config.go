@@ -18,11 +18,10 @@ const (
 )
 
 type EncoderConfig struct {
-	bnStringProvider    blanknodes.StringProvider
-	streamOptions       *jellypb.RdfStreamOptions
-	writeStreamOptions  *EncoderConfig_WriteStreamOptions
-	initialLookupTables *LookupTables
-	maxRowsPerFrame     *int
+	bnStringProvider   blanknodes.StringProvider
+	streamOptions      *jellypb.RdfStreamOptions
+	writeStreamOptions *EncoderConfig_WriteStreamOptions
+	maxRowsPerFrame    *int
 }
 
 func (b EncoderConfig) SetBlankNodeStringProvider(v blanknodes.StringProvider) EncoderConfig {
@@ -39,12 +38,6 @@ func (b EncoderConfig) SetStreamOptions(v *jellypb.RdfStreamOptions) EncoderConf
 
 func (b EncoderConfig) SetWriteStreamOptions(v EncoderConfig_WriteStreamOptions) EncoderConfig {
 	b.writeStreamOptions = &v
-
-	return b
-}
-
-func (b EncoderConfig) SetInitialLookupTables(v LookupTables) EncoderConfig {
-	b.initialLookupTables = &v
 
 	return b
 }
@@ -70,10 +63,6 @@ func (b EncoderConfig) apply(s *EncoderConfig) {
 
 	if b.maxRowsPerFrame != nil {
 		s.maxRowsPerFrame = b.maxRowsPerFrame
-	}
-
-	if b.initialLookupTables != nil {
-		s.initialLookupTables = b.initialLookupTables
 	}
 }
 
@@ -112,30 +101,12 @@ func (b EncoderConfig) newEncoder(streamEncoder jellypbio.RdfStreamWriter) (*Enc
 
 	e.nameLookup = orderedmap.New[string, uint32]()
 
-	if b.initialLookupTables != nil && b.initialLookupTables.Names != nil {
-		for _, entry := range b.initialLookupTables.Names {
-			e.nameLookup.Set(entry.String, entry.ID)
-		}
-	}
-
 	if e.options.MaxPrefixTableSize > 0 {
 		e.prefixLookup = orderedmap.New[string, uint32]()
-
-		if b.initialLookupTables != nil && b.initialLookupTables.Prefixes != nil {
-			for _, entry := range b.initialLookupTables.Prefixes {
-				e.prefixLookup.Set(entry.String, entry.ID)
-			}
-		}
 	}
 
 	if e.options.MaxDatatypeTableSize > 0 {
 		e.datatypeLookup = orderedmap.New[string, uint32]()
-
-		if b.initialLookupTables != nil && b.initialLookupTables.Datatypes != nil {
-			for _, entry := range b.initialLookupTables.Datatypes {
-				e.datatypeLookup.Set(entry.String, entry.ID)
-			}
-		}
 	}
 
 	e.openNewFrame()
