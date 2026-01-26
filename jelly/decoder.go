@@ -80,10 +80,6 @@ func (d *Decoder) Close() error {
 }
 
 func (d *Decoder) Err() error {
-	if d.err == ErrSkipAll {
-		return nil
-	}
-
 	return d.err
 }
 
